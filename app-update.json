@@ -1,0 +1,164 @@
+{
+ "versionName": "2.2.104",
+ "versionCode": 114,
+ "notes": "4K硬解缓冲/OSD台标高清/写入缓存进度/分组频道焦点跟随/香港台湾合并/面板加浓",
+ "main": {
+  "file": "MyTV-2.2.104.apk",
+  "size": 412394320,
+  "sha256": "eae607a841a19909373a3bef9cae44e93581e6f804eee1ac943d27c0b54d1dc6",
+  "parts": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-01@main/MyTV-2.2.104-main.part001.bin",
+    "size": 15728640,
+    "sha256": "be238e7a85e4209dcf3a351dca932eb08180870760b86b970cd62d504127193a"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-01@main/MyTV-2.2.104-main.part002.bin",
+    "size": 15728640,
+    "sha256": "5667be2c9270886d363f4b089e94df1c204290ed6d29d4d14830758e61afe09f"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-01@main/MyTV-2.2.104-main.part003.bin",
+    "size": 15728640,
+    "sha256": "44966d8a6c75bca57d31fbbff36260eb8c1d266fca34e8e73558dfd41cb6db47"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-02@main/MyTV-2.2.104-main.part004.bin",
+    "size": 15728640,
+    "sha256": "57220a16f689764840d9219e17a5e16f168e9dda1238147338e7c15f4afb06a8"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-02@main/MyTV-2.2.104-main.part005.bin",
+    "size": 15728640,
+    "sha256": "4d71d21b32b901b1c30d83409b01804760a4341e52917deaf5ff4d2ae609292c"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-02@main/MyTV-2.2.104-main.part006.bin",
+    "size": 15728640,
+    "sha256": "ce27b200966ffc0f81754115f6791430804da82a4c4957e46d1c42f99ab840c6"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-03@main/MyTV-2.2.104-main.part007.bin",
+    "size": 15728640,
+    "sha256": "30872abb344e8858eb7a497aeb766d5e13a9fa820a226d5af656088ed4c0dee5"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-03@main/MyTV-2.2.104-main.part008.bin",
+    "size": 15728640,
+    "sha256": "ca8236773b3b2b89a5cde53d281ef4444c30a7950626eb62c430ddd23073f7c9"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-03@main/MyTV-2.2.104-main.part009.bin",
+    "size": 15728640,
+    "sha256": "83ea65906b9e82cdd6390d895a93d71eb16525c96dcc95a48af05ef859d9741e"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-04@main/MyTV-2.2.104-main.part010.bin",
+    "size": 15728640,
+    "sha256": "38f8330e38f71a5c22db28166395cbe2e1dde2d849a7270799bc24a6d9fbd9ba"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-04@main/MyTV-2.2.104-main.part011.bin",
+    "size": 15728640,
+    "sha256": "fa06b0b37a99dd2ee510372da54214a3aef13cd6dcc4066aef04fafdc49bd542"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-04@main/MyTV-2.2.104-main.part012.bin",
+    "size": 15728640,
+    "sha256": "8a74b1665ddc6e1bfe81c5b205998a69f852695af727129aab550b5b3f34de71"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-05@main/MyTV-2.2.104-main.part013.bin",
+    "size": 15728640,
+    "sha256": "3dddf190c79d68273a291e5fcfefbafaaa5dd8ca1ced3bd4db03acc3b36bdd63"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-05@main/MyTV-2.2.104-main.part014.bin",
+    "size": 15728640,
+    "sha256": "8533962dfb59f9d0e3f9593e954507a895e8ef619ab42b44555cb9d116278d8f"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-05@main/MyTV-2.2.104-main.part015.bin",
+    "size": 15728640,
+    "sha256": "b11a615cd96d9cdd90d1e2c42271f6246a5586b38f58dfebbda8ac2d6ad0b367"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-06@main/MyTV-2.2.104-main.part016.bin",
+    "size": 15728640,
+    "sha256": "6055371a100753ba3e3f8f39926cc97a6e9138bb9ac81789808e499cf73d81db"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-06@main/MyTV-2.2.104-main.part017.bin",
+    "size": 15728640,
+    "sha256": "d6dc99c659c2d21a4b97720ea9c9b366d6df62b5a2e86870a0f4b4da6503f243"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-06@main/MyTV-2.2.104-main.part018.bin",
+    "size": 15728640,
+    "sha256": "6427fe901e9abfcb8e342f373762272422dd88b16966656df07b5338fde090f2"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-07@main/MyTV-2.2.104-main.part019.bin",
+    "size": 15728640,
+    "sha256": "335874e4f78ced82501521d22598f1f057b8f8b77bac4d11114f320acb7b032c"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-07@main/MyTV-2.2.104-main.part020.bin",
+    "size": 15728640,
+    "sha256": "7c5ba313f73de99c4c600adf3c7cb8e7481ffebd7c7d6d24ce1f4ebbc2a2d52e"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-07@main/MyTV-2.2.104-main.part021.bin",
+    "size": 15728640,
+    "sha256": "a969c415d6f19834834ef6a6c6b8aaee99ecf19c94660ad3be4ef6d2c0dd5c67"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-08@main/MyTV-2.2.104-main.part022.bin",
+    "size": 15728640,
+    "sha256": "ba238b63b03ca81a1901987519718f3057016afb5d6cf02cca4b5e5cb23af03a"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-08@main/MyTV-2.2.104-main.part023.bin",
+    "size": 15728640,
+    "sha256": "e530c3a69ba85b9cb64e218ce0e88fc65d4cb56cc85e53e81d86e10eb93b3b48"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-08@main/MyTV-2.2.104-main.part024.bin",
+    "size": 15728640,
+    "sha256": "459c1fc00d3446b8fde3e4fa63fa94c6119de0e8f291f43c143846706f7f4e09"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-09@main/MyTV-2.2.104-main.part025.bin",
+    "size": 15728640,
+    "sha256": "203a6eb10223c30abd21795ae9fa4908dcdd444c34a5296c237ab60fa1d2829f"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-09@main/MyTV-2.2.104-main.part026.bin",
+    "size": 15728640,
+    "sha256": "31eea3f422e2b1b55a54a9d715b142f0ba2ef5462d5ec40148acff21e0d76c93"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-09@main/MyTV-2.2.104-main.part027.bin",
+    "size": 3449680,
+    "sha256": "4688c123b7b27a3e0a858ecc38b42041728ad15b40c6c07b9726d50964847900"
+   }
+  ]
+ },
+ "android4": {
+  "file": "MyTV-2.2.104-android4.apk",
+  "size": 21599693,
+  "sha256": "a8605257391a2940ead9478fa724b32dce89f52a4bdff3b16fc98386dd3d073b",
+  "parts": [
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-10@main/MyTV-2.2.104-android4.part001.bin",
+    "size": 15728640,
+    "sha256": "7b8cd16a4412193edf3bf657299017fd7362cde8949e08d70ce3d3af38cd8404"
+   },
+   {
+    "url": "https://cdn.jsdelivr.net/gh/genglijungeng-ship-it/mytv-parts-10@main/MyTV-2.2.104-android4.part002.bin",
+    "size": 5871053,
+    "sha256": "51f099fd75a155b458b6de126180a4b7126c431e1a2c3c434dcaccd6251295a0"
+   }
+  ]
+ }
+}
